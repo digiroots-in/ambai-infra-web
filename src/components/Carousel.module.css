@@ -1,0 +1,191 @@
+.carouselSection {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  min-height: 700px;
+  overflow: hidden;
+  background-color: var(--ink);
+}
+
+.backgrounds {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.slideBg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.slideImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.gradientOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(15, 25, 35, 0.9) 0%, rgba(15, 61, 34, 0.4) 50%, rgba(185, 134, 46, 0.1) 100%);
+  z-index: 2;
+  mix-blend-mode: multiply;
+}
+
+.vignetteOverlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 30%, rgba(0,0,0,0.5) 100%);
+  z-index: 3;
+}
+
+.overlayContainer {
+  position: relative;
+  z-index: 10;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: 140px;
+}
+
+.textContent {
+  margin-bottom: 40px;
+  max-width: 800px;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-family: var(--display);
+  font-size: clamp(32px, 5vw, 64px);
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.1;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+/* Glassmorphism Controls */
+.glassControls {
+  position: absolute;
+  bottom: 40px;
+  left: var(--edge);
+  right: var(--edge);
+  display: grid;
+  grid-template-columns: 240px 1fr auto;
+  align-items: center;
+  gap: 32px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 18px 24px;
+  border-radius: 12px;
+}
+
+.slideInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--white);
+}
+
+.slideIdx {
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.slideLabel {
+  font-family: var(--body);
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  opacity: 0.9;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.progressBars {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.progressTrack {
+  flex: 1;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+  overflow: hidden;
+  position: relative;
+  border: none;
+  padding: 0;
+  transition: height 0.2s;
+  cursor: pointer;
+}
+
+.progressTrack:hover {
+  height: 6px;
+}
+
+.progressFill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: var(--progress);
+  background: var(--gold);
+  border-radius: 2px;
+}
+
+.arrows {
+  display: flex;
+  gap: 8px;
+}
+
+.arrowBtn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  color: var(--white);
+  border: 1px solid rgba(255,255,255,0.05);
+  transition: all 0.2s ease;
+}
+
+.arrowBtn:hover {
+  background: rgba(255,255,255,0.2);
+  border-color: rgba(255,255,255,0.3);
+}
+
+@media (max-width: 900px) {
+  .glassControls {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    bottom: 24px;
+    padding: 16px;
+  }
+  .slideInfo {
+    justify-content: space-between;
+  }
+  .arrows {
+    display: none;
+  }
+}
