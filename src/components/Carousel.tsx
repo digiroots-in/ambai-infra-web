@@ -36,7 +36,7 @@ const DELAY = 5000;
 export default function Carousel() {
   const [current, setCurrent] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
-  
+
   const progressRef = useRef(0);
   const requestRef = useRef<number | null>(null);
   const lastTimeRef = useRef<number | null>(null);
@@ -62,7 +62,7 @@ export default function Carousel() {
       if (lastTimeRef.current != null && !isPaused) {
         const deltaTime = time - lastTimeRef.current;
         progressRef.current += (deltaTime / DELAY) * 100;
-        
+
         if (progressRef.current >= 100) {
           progressRef.current = 0;
           nextSlide();
@@ -85,7 +85,7 @@ export default function Carousel() {
   }, [current, isPaused]);
 
   return (
-    <section 
+    <section
       className={styles.carouselSection}
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
@@ -100,8 +100,8 @@ export default function Carousel() {
             exit={{ opacity: 0 }}
             transition={{ duration: 1.2, ease: "easeInOut" }}
           >
-            <motion.img 
-              src={slides[current].image} 
+            <motion.img
+              src={slides[current].image}
               alt={slides[current].alt}
               className={styles.slideImg}
               initial={{ scale: 1.05 }}
@@ -117,7 +117,7 @@ export default function Carousel() {
 
       <div className={`container ${styles.overlayContainer}`}>
         <AnimatePresence mode="wait">
-          <motion.div 
+          <motion.div
             key={current}
             className={styles.textContent}
             initial={{ opacity: 0, y: 20 }}
@@ -129,8 +129,10 @@ export default function Carousel() {
             <h2 className={styles.title}>{slides[current].title}</h2>
           </motion.div>
         </AnimatePresence>
+      </div>
 
-        {/* Floating Glass Controls */}
+      {/* Floating Glass Controls */}
+      <div className={styles.controlsWrapper}>
         <div className={styles.glassControls}>
           <div className={styles.slideInfo}>
             <span className={styles.slideIdx}>{(current + 1).toString().padStart(2, '0')}</span>
@@ -139,14 +141,14 @@ export default function Carousel() {
 
           <div className={styles.progressBars}>
             {slides.map((_, i) => (
-              <button 
-                key={i} 
+              <button
+                key={i}
                 className={styles.progressTrack}
                 onClick={() => goTo(i)}
                 aria-label={`Go to slide ${i + 1}`}
               >
-                <div 
-                  className={styles.progressFill} 
+                <div
+                  className={styles.progressFill}
                   style={{ '--progress': `${progresses[i]}%` } as React.CSSProperties}
                 />
               </button>

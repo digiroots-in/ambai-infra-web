@@ -1,8 +1,9 @@
 .carouselSection {
   position: relative;
-  width: 100vw;
-  height: 100vh;
-  min-height: 700px;
+  width: 100%;
+  margin-top: 60px;
+  height: 70vh;
+  min-height: 500px;
   overflow: hidden;
   background-color: var(--ink);
 }
@@ -38,7 +39,7 @@
 .vignetteOverlay {
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at center, transparent 30%, rgba(0,0,0,0.5) 100%);
+  background: radial-gradient(circle at center, transparent 30%, rgba(0, 0, 0, 0.5) 100%);
   z-index: 3;
 }
 
@@ -49,7 +50,7 @@
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding-bottom: 140px;
+  padding-bottom: 56px;
 }
 
 .textContent {
@@ -74,15 +75,22 @@
   font-weight: 800;
   color: var(--white);
   line-height: 1.1;
-  text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
 }
 
 /* Glassmorphism Controls */
-.glassControls {
+.controlsWrapper {
   position: absolute;
-  bottom: 40px;
-  left: var(--edge);
-  right: var(--edge);
+  bottom: 56px;
+  left: 0;
+  right: 0;
+  padding-inline: var(--edge);
+  max-width: var(--container);
+  margin-inline: auto;
+  z-index: 10;
+}
+
+.glassControls {
   display: grid;
   grid-template-columns: 240px 1fr auto;
   align-items: center;
@@ -90,7 +98,7 @@
   background: rgba(255, 255, 255, 0.05);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255,255,255,0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   padding: 18px 24px;
   border-radius: 12px;
 }
@@ -164,15 +172,15 @@
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  background: rgba(255,255,255,0.1);
+  background: rgba(255, 255, 255, 0.1);
   color: var(--white);
-  border: 1px solid rgba(255,255,255,0.05);
+  border: 1px solid rgba(255, 255, 255, 0.05);
   transition: all 0.2s ease;
 }
 
 .arrowBtn:hover {
-  background: rgba(255,255,255,0.2);
-  border-color: rgba(255,255,255,0.3);
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.3);
 }
 
 @media (max-width: 900px) {
@@ -182,9 +190,11 @@
     bottom: 24px;
     padding: 16px;
   }
+
   .slideInfo {
     justify-content: space-between;
   }
+
   .arrows {
     display: none;
   }

@@ -58,10 +58,10 @@ export default function Header() {
           <Image
             src="/images/ambaai_logo.png"
             alt="Ambaai Infrastructure"
-            width={114}
-            height={38}
+            width={180}
+            height={60}
             priority
-            style={{ display: 'block', height: '38px', width: 'auto' }}
+            style={{ display: 'block', height: '60px', width: 'auto' }}
           />
         </Link>
 
@@ -79,14 +79,14 @@ export default function Header() {
           ))}
           <li className="nav-mobile-cta">
             <Link href="/contact" className="btn btn-clay" style={{ width: '100%', justifyContent: 'center' }} onClick={() => setIsOpen(false)}>
-              Get a Quote &rarr;
+              Contact Us &rarr;
             </Link>
           </li>
         </ul>
 
         <div className="nav-cta">
           <Link href="/contact" className="btn btn-clay btn-desktop-cta">
-            Get a Quote <span aria-hidden="true" className="btn-arrow">&rarr;</span>
+            Contact Us <span aria-hidden="true" className="btn-arrow">&rarr;</span>
           </Link>
           <button
             className={`nav-toggle${isOpen ? ' open' : ''}`}

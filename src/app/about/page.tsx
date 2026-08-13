@@ -68,73 +68,7 @@ export default function About() {
         </div>
       </section>
 
-      {/* ============ FOUNDERS ============ */}
-      <section>
-        <div className="container">
-          <div className="section-head">
-            <div>
-              <p className="eyebrow">Leadership</p>
-              <h2>Our founders.</h2>
-            </div>
-          </div>
-          <div className="grid-2" style={{ gap: '24px' }}>
-            <Reveal delay={0.1} className="bg-white-panel" style={{ padding: '34px', display: 'flex', gap: '22px', alignItems: 'center' }}>
-              <div style={{ flex: 'none', width: '74px', height: '74px', borderRadius: '50%', background: 'var(--green-deep)', color: 'var(--gold)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--display)', fontWeight: 900, fontSize: '24px' }}>SN</div>
-              <div>
-                <h3 style={{ fontSize: '19px' }}>Sagar Subhash Nalavde</h3>
-                <p className="eyebrow" style={{ marginTop: '6px' }}>Managing Director</p>
-                <p style={{ marginTop: '8px', fontFamily: 'var(--mono)', fontSize: '13.5px', color: 'var(--ink-soft)' }}>Mob. 7470119999</p>
-              </div>
-            </Reveal>
-            <Reveal delay={0.2} className="bg-white-panel" style={{ padding: '34px', display: 'flex', gap: '22px', alignItems: 'center' }}>
-              <div style={{ flex: 'none', width: '74px', height: '74px', borderRadius: '50%', background: 'var(--green-deep)', color: 'var(--gold)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--display)', fontWeight: 900, fontSize: '24px' }}>AP</div>
-              <div>
-                <h3 style={{ fontSize: '19px' }}>Akshraj Pungavakar</h3>
-                <p className="eyebrow" style={{ marginTop: '6px' }}>Managing Director</p>
-                <p style={{ marginTop: '8px', fontFamily: 'var(--mono)', fontSize: '13.5px', color: 'var(--ink-soft)' }}>Mob. 9657201155</p>
-              </div>
-            </Reveal>
-          </div>
-        </div>
-      </section>
 
-      {/* ============ TEAM ============ */}
-      <section style={{ paddingTop: 0 }}>
-        <div className="container">
-          <div className="section-head">
-            <div>
-              <p className="eyebrow">On every site</p>
-              <h2>Our team.</h2>
-            </div>
-          </div>
-          <Reveal className="grid-4" style={{ gap: '1px', background: 'var(--line)', border: '1px solid var(--line)' }}>
-            <div style={{ background: 'var(--paper)', padding: '28px 22px' }}>
-              <div style={{ width: '46px', height: '46px', borderRadius: '50%', background: 'var(--clay-soft)', color: 'var(--clay)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--mono)', fontWeight: 600, fontSize: '13px' }}>LS</div>
-              <h3 style={{ fontSize: '16.5px', marginTop: '16px' }}>Laxman Surve</h3>
-              <p style={{ color: 'var(--ink-soft)', fontSize: '13.5px', marginTop: '4px' }}>BE Civil</p>
-              <p className="eyebrow" style={{ marginTop: '10px' }}>35 yrs experience</p>
-            </div>
-            <div style={{ background: 'var(--paper)', padding: '28px 22px' }}>
-              <div style={{ width: '46px', height: '46px', borderRadius: '50%', background: 'var(--clay-soft)', color: 'var(--clay)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--mono)', fontWeight: 600, fontSize: '13px' }}>SP</div>
-              <h3 style={{ fontSize: '16.5px', marginTop: '16px' }}>Sunil V. Patil</h3>
-              <p style={{ color: 'var(--ink-soft)', fontSize: '13.5px', marginTop: '4px' }}>Sr. Engineer, Civil Diploma</p>
-              <p className="eyebrow" style={{ marginTop: '10px' }}>30 yrs experience</p>
-            </div>
-            <div style={{ background: 'var(--paper)', padding: '28px 22px' }}>
-              <div style={{ width: '46px', height: '46px', borderRadius: '50%', background: 'var(--clay-soft)', color: 'var(--clay)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--mono)', fontWeight: 600, fontSize: '13px' }}>SH</div>
-              <h3 style={{ fontSize: '16.5px', marginTop: '16px' }}>Swapnil S. Hajare</h3>
-              <p style={{ color: 'var(--ink-soft)', fontSize: '13.5px', marginTop: '4px' }}>Site Supervisor</p>
-              <p className="eyebrow" style={{ marginTop: '10px' }}>12 yrs experience</p>
-            </div>
-            <div style={{ background: 'var(--paper)', padding: '28px 22px' }}>
-              <div style={{ width: '46px', height: '46px', borderRadius: '50%', background: 'var(--clay-soft)', color: 'var(--clay)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--mono)', fontWeight: 600, fontSize: '13px' }}>JP</div>
-              <h3 style={{ fontSize: '16.5px', marginTop: '16px' }}>Jagdish V. Patil</h3>
-              <p style={{ color: 'var(--ink-soft)', fontSize: '13.5px', marginTop: '4px' }}>Site Supervisor</p>
-              <p className="eyebrow" style={{ marginTop: '10px' }}>15 yrs experience</p>
-            </div>
-          </Reveal>
-        </div>
-      </section>
 
       <section style={{ background: 'var(--clay)', color: 'var(--white)', paddingBlock: '70px' }}>
         <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '30px', flexWrap: 'wrap' }}>

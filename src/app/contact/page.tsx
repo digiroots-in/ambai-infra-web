@@ -105,11 +105,7 @@ export default function Contact() {
         </div>
       </section>
 
-      <section style={{ paddingTop: 0 }}>
-        <Reveal className="container cut-frame" style={{ aspectRatio: '16/6' }}>
-          <img src="/images/about-excavator.jpg" alt="Ambaai Infrastructure excavator at a commercial site, ready for the next job" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-        </Reveal>
-      </section>
+
     </>
   );
 }
