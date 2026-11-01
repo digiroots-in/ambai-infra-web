@@ -1,9 +1,9 @@
 .carouselSection {
   position: relative;
   width: 100%;
-  margin-top: 60px;
-  height: 70vh;
-  min-height: 500px;
+  height: 100vh;
+  height: 100svh;
+  min-height: 560px;
   overflow: hidden;
   background-color: var(--ink);
 }

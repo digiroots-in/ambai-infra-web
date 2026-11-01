@@ -335,6 +335,51 @@ h4 {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
+/* Home: header floats over the full-screen hero, glass while over it */
+.site-header.is-home {
+  position: fixed;
+  left: 0;
+  right: 0;
+}
+
+.site-header.over-hero {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border-bottom-color: rgba(255, 255, 255, 0.22);
+  box-shadow: none;
+}
+
+.site-header .brand img {
+  transition: filter .3s ease;
+}
+
+.site-header.over-hero .brand img {
+  filter: brightness(0) invert(1) drop-shadow(0 1px 6px rgba(0, 0, 0, 0.35));
+}
+
+.site-header.over-hero .nav-toggle span,
+.site-header.over-hero .nav-toggle span::before,
+.site-header.over-hero .nav-toggle span::after {
+  background: var(--white);
+}
+
+@media (min-width: 881px) {
+  .site-header.over-hero .nav-links a {
+    color: rgba(255, 255, 255, 0.92);
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+  }
+
+  .site-header.over-hero .nav-links a:hover,
+  .site-header.over-hero .nav-links a.active {
+    color: var(--white);
+  }
+
+  .site-header.over-hero .nav-links a.active::after {
+    background: var(--gold);
+  }
+}
+
 .nav {
   display: flex;
   align-items: center;

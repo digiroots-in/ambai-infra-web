@@ -16,12 +16,15 @@ export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [visible, setVisible] = useState(true);
+  const [overHero, setOverHero] = useState(true);
   const pathname = usePathname();
+  const isHome = pathname === '/';
   const [lastScrollY, setLastScrollY] = useState(0);
 
   const handleScroll = useCallback(() => {
     const currentY = window.scrollY;
     setScrolled(currentY > 8);
+    setOverHero(currentY < window.innerHeight - 100);
     if (currentY > 80) {
       setVisible(currentY < lastScrollY || currentY < 40);
     } else {
@@ -34,6 +37,10 @@ export default function Header() {
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, [handleScroll]);
+
+  useEffect(() => {
+    setOverHero(window.scrollY < window.innerHeight - 100);
+  }, [pathname]);
 
   useEffect(() => {
     setIsOpen(false);
@@ -50,7 +57,7 @@ export default function Header() {
 
   return (
     <header
-      className={`site-header${scrolled ? ' scrolled' : ''}`}
+      className={`site-header${isHome ? ' is-home' : ''}${scrolled ? ' scrolled' : ''}${isHome && overHero && !isOpen ? ' over-hero' : ''}`}
       style={{ transform: visible ? 'translateY(0)' : 'translateY(-100%)' }}
     >
       <nav className="nav container">
