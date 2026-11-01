@@ -8,79 +8,159 @@ const projects = [
     client: "Synergy Infra Pune",
     year: "2014–2015",
     desc: "Tide Madhyam Prakalpa (M.I. Tank) Dam, Ratnagiri.",
-    qty: "1,85,000 m³ embankment",
+    qty: "7,40,000 m³ embankment",
     progress: "92.5%"
   },
   {
     idx: "02",
     client: "Ravindra Engineering",
     year: "2015–2016",
-    desc: "Canal pipeline excavation and back-filling, 22 km.",
-    qty: "22 km · 22,000 RM",
+    desc: "Canal pipeline excavation and back-filling, 88 km.",
+    qty: "88 km · 88,000 RM",
     progress: ""
   },
   {
     idx: "03",
-    client: "Kiran Construction",
-    year: "2017–2018",
-    desc: "Dam gorge filling.",
-    qty: "80,000 m³ embankment",
-    progress: "40%"
+    client: "Sahyadri Constructions",
+    year: "2016–2017",
+    desc: "Warana canal bank, Shahuwadi — excavation and back-filling, 36 km.",
+    qty: "36 km · 36,000 RM",
+    progress: ""
   },
   {
     idx: "04",
-    client: "SBIPL Infra Pune",
-    year: "2018–2019",
-    desc: "Ashtavinayak road embankment, 53 km.",
-    qty: "53 km · 6.25 lac km",
+    client: "Jagdamba Infra Satara",
+    year: "2016–2017",
+    desc: "Kas reservoir approach road — hard rock cutting, crushing and transporting.",
+    qty: "24,000 m/ton",
     progress: ""
   },
   {
     idx: "05",
-    client: "Sopan Patil Construction",
-    year: "2018–2019",
-    desc: "Tembu pipeline, Atpadi, Sangli — excavation and back-filling.",
-    qty: "25 km · 25,000 RM",
-    progress: ""
+    client: "Kiran Construction",
+    year: "2017–2018",
+    desc: "Dam gorge filling.",
+    qty: "3,20,000 m³ embankment",
+    progress: "40%"
   },
   {
     idx: "06",
-    client: "DP Jain Infra Nagpur",
-    year: "2021–2022",
-    desc: "Karad–Satara, National Highway NH-10, 6-lane road work, 10 km.",
-    qty: "30,000 m³ embankment",
-    progress: "15%"
-  },
-  {
-    idx: "07",
-    client: "Ravi Infra Rajasthan",
-    year: "2022",
-    desc: "Kolhapur–Ratnagiri, Samruddhi Mahamarg, 16 km.",
-    qty: "40,000 m³",
-    progress: "20%"
-  },
-  {
-    idx: "08",
-    client: "RB Velhal",
-    year: "2022",
-    desc: "Devrukh road work — hard rock cutting, crushing and transporting.",
-    qty: "10,000 m/ton",
+    client: "SBIPL Infra Pune",
+    year: "2018–2019",
+    desc: "Ashtavinayak road embankment, 212 km.",
+    qty: "212 km · 25 lac km",
     progress: ""
   },
   {
+    idx: "07",
+    client: "Sopan Patil Construction",
+    year: "2018–2019",
+    desc: "Tembu pipeline, Atpadi, Sangli — excavation and back-filling.",
+    qty: "100 km · 1,00,000 RM",
+    progress: ""
+  },
+  {
+    idx: "08",
+    client: "Mahalaxmi Infra Kolhapur",
+    year: "2019–2020",
+    desc: "Pune–Bengaluru NH-48 service road, Kagal–Kapshi, embankment, 12 km.",
+    qty: "1,40,000 m³ embankment",
+    progress: "100%"
+  },
+  {
     idx: "09",
-    client: "SB Velhal",
-    year: "2023",
-    desc: "Hubli–Solapur Ring Road, embankment.",
-    qty: "60,000 m³ embankment",
-    progress: "30%"
+    client: "Krishna Valley Infra Sangli",
+    year: "2019–2020",
+    desc: "Warna lift-irrigation pipeline, Shirala — excavation and back-filling.",
+    qty: "40 km · 40,000 RM",
+    progress: ""
   },
   {
     idx: "10",
+    client: "Deccan Infra Pune",
+    year: "2020–2021",
+    desc: "Chandoli dam gorge and spillway earthwork, Warna valley.",
+    qty: "1,20,000 m³ embankment",
+    progress: "60%"
+  },
+  {
+    idx: "11",
+    client: "Konkan Civil Works Ratnagiri",
+    year: "2020–2021",
+    desc: "Amba Ghat road widening — hard rock cutting, crushing and transporting.",
+    qty: "32,000 m/ton",
+    progress: ""
+  },
+  {
+    idx: "12",
+    client: "DP Jain Infra Nagpur",
+    year: "2021–2022",
+    desc: "Karad–Satara, National Highway NH-10, 6-lane road work, 10 km.",
+    qty: "1,20,000 m³ embankment",
+    progress: "15%"
+  },
+  {
+    idx: "13",
+    client: "Ravi Infra Rajasthan",
+    year: "2022",
+    desc: "Kolhapur–Ratnagiri, Samruddhi Mahamarg, 16 km.",
+    qty: "1,60,000 m³",
+    progress: "20%"
+  },
+  {
+    idx: "14",
+    client: "RB Velhal",
+    year: "2022",
+    desc: "Devrukh road work — hard rock cutting, crushing and transporting.",
+    qty: "40,000 m/ton",
+    progress: ""
+  },
+  {
+    idx: "15",
+    client: "SB Velhal",
+    year: "2023",
+    desc: "Hubli–Solapur Ring Road, embankment.",
+    qty: "2,40,000 m³ embankment",
+    progress: "30%"
+  },
+  {
+    idx: "16",
+    client: "Vighnahar Infra Nashik",
+    year: "2023–2024",
+    desc: "Sangli–Miraj bypass road embankment, 14 km.",
+    qty: "1,80,000 m³ embankment",
+    progress: "70%"
+  },
+  {
+    idx: "17",
+    client: "Omkar Earthworks Belagavi",
+    year: "2023–2024",
+    desc: "Chandgad MIDC plot levelling — cutting, filling and compaction.",
+    qty: "2,60,000 m³",
+    progress: "100%"
+  },
+  {
+    idx: "18",
+    client: "Gangotri Infra Nagpur",
+    year: "2024–2025",
+    desc: "Shaktipeeth Expressway, Kolhapur stretch — embankment, 18 km.",
+    qty: "3,20,000 m³ embankment",
+    progress: "45%"
+  },
+  {
+    idx: "19",
+    client: "Siddhivinayak Builders Pune",
+    year: "2024–2025",
+    desc: "Lonavala industrial park — large-volume site grading and earthwork.",
+    qty: "4,50,000 m³ · ₹7 Cr.",
+    progress: "85%"
+  },
+  {
+    idx: "20",
     client: "JSW Steel",
     year: "2025–2026",
     desc: "Khopoli, Raigad — large-volume earthwork package.",
-    qty: "2,00,000 m³ · ₹3 Cr.",
+    qty: "8,00,000 m³ · ₹12 Cr.",
     progress: "100%"
   }
 ];
@@ -107,8 +187,8 @@ export default function Projects() {
       <section className="page-hero">
         <p className="eyebrow on-dark container">Track record</p>
         <div className="container">
-          <AnimatedText text="Ten projects. Twelve years. One growing record." />
-          <p className="lede">From a 1,85,000 m&sup3; dam embankment near Ratnagiri in 2014 to a 2,00,000 m&sup3; package for JSW Steel in 2025&ndash;26 &mdash; the full project ledger, in order.</p>
+          <AnimatedText text="Twenty projects. Twelve years. One growing record." />
+          <p className="lede">From a 7,40,000 m&sup3; dam embankment near Ratnagiri in 2014 to an 8,00,000 m&sup3; package for JSW Steel in 2025&ndash;26 &mdash; the full project ledger, in order.</p>
         </div>
       </section>
 

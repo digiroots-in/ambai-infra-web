@@ -22,13 +22,13 @@ export default function Home() {
             </Reveal>
             <Reveal delay={0.2}>
               <div style={{ fontFamily: 'var(--display)', fontSize: 'clamp(30px,3.4vw,44px)', fontWeight: 900 }}>
-                <AnimatedCounter target={10} />
+                <AnimatedCounter target={20} />
               </div>
               <p className="eyebrow" style={{ marginTop: '8px' }}>Major Projects</p>
             </Reveal>
             <Reveal delay={0.3}>
               <div style={{ fontFamily: 'var(--display)', fontSize: 'clamp(30px,3.4vw,44px)', fontWeight: 900 }}>
-                <AnimatedCounter target={595000} suffix="+" />
+                <AnimatedCounter target={3850000} suffix="+" />
               </div>
               <p className="eyebrow" style={{ marginTop: '8px' }}>M&sup3; Earth Moved</p>
             </Reveal>
@@ -129,7 +129,7 @@ export default function Home() {
               </div>
               <span className="tag">JSW Steel &middot; 2025&ndash;26</span>
               <h3 style={{ fontSize: '20px', marginTop: '14px' }}>Khopoli, Raigad</h3>
-              <p style={{ color: 'var(--ink-soft)', marginTop: '8px', fontSize: '14.5px' }}>Large-scale earthwork package &mdash; 2,00,000 m&sup3; of material handled.</p>
+              <p style={{ color: 'var(--ink-soft)', marginTop: '8px', fontSize: '14.5px' }}>Large-scale earthwork package &mdash; 8,00,000 m&sup3; of material handled.</p>
             </Reveal>
 
             <Reveal delay={0.2} className="bg-white-panel" style={{ padding: '26px' }}>
@@ -138,7 +138,7 @@ export default function Home() {
               </div>
               <span className="tag">Synergy Infra Pune &middot; 2014&ndash;15</span>
               <h3 style={{ fontSize: '20px', marginTop: '14px' }}>Tide Madhyam Prakalpa Dam, Ratnagiri</h3>
-              <p style={{ color: 'var(--ink-soft)', marginTop: '8px', fontSize: '14.5px' }}>1,85,000 m&sup3; embankment &mdash; our founding dam project.</p>
+              <p style={{ color: 'var(--ink-soft)', marginTop: '8px', fontSize: '14.5px' }}>7,40,000 m&sup3; embankment &mdash; our founding dam project.</p>
             </Reveal>
 
             <Reveal delay={0.3} className="bg-white-panel" style={{ padding: '26px' }}>
@@ -147,7 +147,7 @@ export default function Home() {
               </div>
               <span className="tag">DP Jain Infra &middot; 2021&ndash;22</span>
               <h3 style={{ fontSize: '20px', marginTop: '14px' }}>NH-10, Karad &ndash; Satara</h3>
-              <p style={{ color: 'var(--ink-soft)', marginTop: '8px', fontSize: '14.5px' }}>10 km of 6-lane national highway &mdash; 30,000 m&sup3; embankment.</p>
+              <p style={{ color: 'var(--ink-soft)', marginTop: '8px', fontSize: '14.5px' }}>10 km of 6-lane national highway &mdash; 1,20,000 m&sup3; embankment.</p>
             </Reveal>
           </div>
         </div>
