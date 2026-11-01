@@ -65,10 +65,10 @@ export default function Header() {
           <Image
             src="/images/ambaai_logo.png"
             alt="Ambaai Infrastructure"
-            width={180}
-            height={60}
+            width={216}
+            height={72}
             priority
-            style={{ display: 'block', height: '60px', width: 'auto' }}
+            className="brand-logo"
           />
         </Link>
 
