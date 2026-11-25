@@ -106,8 +106,6 @@ export default function Header() {
           </button>
         </div>
       </nav>
-
-      {isOpen && <div className="nav-backdrop" onClick={() => setIsOpen(false)} />}
     </header>
   );
 }

@@ -356,7 +356,7 @@ h4 {
   background: var(--white);
 }
 
-@media (min-width: 881px) {
+@media (min-width: 1101px) {
   .site-header.over-hero .nav-links a {
     color: rgba(255, 255, 255, 0.92);
     text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
@@ -486,6 +486,12 @@ h4 {
   top: 18px;
 }
 
+.nav-toggle span::before,
+.nav-toggle span::after {
+  left: 0;
+  right: 0;
+}
+
 .nav-toggle span::before {
   top: -7px;
 }
@@ -506,32 +512,55 @@ h4 {
   transform: translateY(-7px) rotate(-45deg);
 }
 
-@media (max-width: 880px) {
+@media (max-width: 1100px) {
   .brand-logo {
-    height: 70px;
+    height: 60px;
   }
 
+  .nav-cta .btn-desktop-cta {
+    display: none;
+  }
+
+  /* The header is transformed, so the menu is positioned against it, not the viewport */
   .nav-links {
-    position: fixed;
-    inset: 65px 0 0 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: calc(100vh - 81px);
+    height: calc(100dvh - 81px);
+    overflow-y: auto;
     background: var(--white);
     flex-direction: column;
     align-items: stretch;
     padding: 10px var(--edge) 30px;
     transform: translateX(-100%);
-    transition: transform .3s ease;
+    visibility: hidden;
+    transition: transform .3s ease, visibility .3s ease;
     border-top: 1px solid var(--line);
     z-index: 99;
   }
 
   .nav-links.open {
     transform: translateX(0);
+    visibility: visible;
   }
 
   .nav-links a {
+    display: block;
     padding: 16px 0;
     border-bottom: 1px solid var(--line);
-    font-size: 14px;
+    font-size: 15px;
+  }
+
+  .nav-links a.active::after {
+    content: none;
+  }
+
+  .nav-links .nav-mobile-cta a {
+    display: flex;
+    color: var(--white);
+    border-bottom: none;
   }
 
   .nav-cta .btn span.btn-label-full {
@@ -541,25 +570,6 @@ h4 {
   .nav-toggle {
     display: block;
   }
-
-  /* Mobile menu backdrop */
-  .nav-backdrop {
-    position: fixed;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.4);
-    z-index: 90;
-    animation: fadeIn .2s ease forwards;
-  }
-
-  @keyframes fadeIn {
-    from {
-      opacity: 0;
-    }
-
-    to {
-      opacity: 1;
-    }
-  }
 }
 
 /* ---------- Mobile CTA in nav ---------- */
@@ -568,7 +578,7 @@ h4 {
   margin-top: 12px;
 }
 
-@media (min-width: 881px) {
+@media (min-width: 1101px) {
   .nav-mobile-cta {
     display: none;
   }
@@ -1332,5 +1342,43 @@ hr.rule {
   to {
     opacity: 0.7;
     transform: translateY(0);
+  }
+}
+
+/* ---------- Small screens: override desktop inline styles ---------- */
+.split-about>*,
+.split-even>*,
+.split-contact>*,
+.grid-2>*,
+.grid-3>* {
+  min-width: 0;
+}
+
+@media (max-width: 980px) {
+  .split-about,
+  .split-even,
+  .split-contact {
+    gap: 36px !important;
+  }
+
+  .gallery-mosaic>* {
+    grid-row: auto !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .gallery-mosaic {
+    grid-auto-rows: 220px;
+  }
+
+  section .container.cut-frame,
+  section.container.cut-frame {
+    aspect-ratio: 4/3 !important;
+    width: calc(100% - 2 * var(--edge));
+    padding-inline: 0;
+  }
+
+  .section-head {
+    gap: 20px;
   }
 }
