@@ -2,6 +2,11 @@ import Link from 'next/link';
 import AnimatedText from '@/components/AnimatedText';
 import Reveal from '@/components/Reveal';
 
+const MAP_LINK = 'https://maps.app.goo.gl/ZKPZY8fRbrKNKxnUA?g_st=iw';
+// Preview is searched by address; swap in "lat,lng" for an exact pin.
+const MAP_QUERY = '5th Lane, Rajarampuri, Kolhapur, Maharashtra 416008';
+const MAP_EMBED = `https://www.google.com/maps?q=${encodeURIComponent(MAP_QUERY)}&z=17&output=embed`;
+
 export default function Contact() {
   return (
     <>
@@ -15,6 +20,11 @@ export default function Contact() {
         }
         .field input:focus, .field textarea:focus, .field select:focus{ border-color:var(--clay); outline:none; }
         .field textarea{ resize:vertical; min-height:120px; }
+        .map-card{ display:block; padding:24px; transition:box-shadow .2s ease, transform .2s ease; }
+        .map-card:hover{ transform:translateY(-2px); box-shadow:0 8px 24px rgba(0,0,0,0.10); }
+        .map-frame{ margin-top:14px; height:300px; border:1px solid var(--line); overflow:hidden; }
+        .map-frame iframe{ width:100%; height:100%; border:0; display:block; pointer-events:none; }
+        .map-cta{ display:inline-block; margin-top:14px; font-family:var(--mono); font-size:13px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--clay); }
       ` }} />
       <section className="page-hero">
         <p className="eyebrow on-dark container">Get in touch</p>
@@ -43,22 +53,16 @@ export default function Contact() {
 
               <div className="bg-white-panel" style={{ padding: '24px' }}>
                 <p className="eyebrow">Email</p>
-                <p style={{ marginTop: '10px', fontSize: '15.5px' }}><a href="mailto:ambaaiinfrastructurepvtltd@gmail.com" style={{ color: 'var(--clay)' }}>ambaaiinfrastructurepvtltd@gmail.com</a></p>
+                <p style={{ marginTop: '10px', fontSize: '15.5px' }}><a href="mailto:info@ambaaiinfra.com" style={{ color: 'var(--clay)' }}>info@ambaaiinfra.com</a></p>
               </div>
 
-              <div className="bg-white-panel" style={{ padding: '24px' }}>
-                <p className="eyebrow">Managing directors</p>
-                <div style={{ marginTop: '12px', display: 'grid', gap: '10px', fontSize: '15px' }}>
-                  <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                    <span>Sagar Subhash Nalavde</span>
-                    <a href="tel:+917470119999" style={{ fontFamily: 'var(--mono)', color: 'var(--clay)' }}>7470119999</a>
-                  </div>
-                  <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                    <span>Akshraj Pungavakar</span>
-                    <a href="tel:+919657201155" style={{ fontFamily: 'var(--mono)', color: 'var(--clay)' }}>9657201155</a>
-                  </div>
+              <a className="bg-white-panel map-card" href={MAP_LINK} target="_blank" rel="noopener noreferrer" aria-label="Open our location in Google Maps">
+                <p className="eyebrow">Location</p>
+                <div className="map-frame">
+                  <iframe src={MAP_EMBED} title="Map showing Ambaai Infrastructure's location" loading="lazy" tabIndex={-1} />
                 </div>
-              </div>
+                <span className="map-cta">Open in Google Maps <span className="btn-arrow" aria-hidden="true">&rarr;</span></span>
+              </a>
 
             </div>
           </Reveal>
@@ -66,7 +70,7 @@ export default function Contact() {
           <Reveal delay={0.2} className="bg-white-panel" style={{ padding: '36px' }}>
             <p className="eyebrow">Project enquiry</p>
             <h2 style={{ fontSize: '24px', marginTop: '12px', marginBottom: '26px' }}>Send us the details.</h2>
-            <form action="mailto:ambaaiinfrastructurepvtltd@gmail.com" method="post" encType="text/plain">
+            <form action="mailto:info@ambaaiinfra.com" method="post" encType="text/plain">
               <div className="grid-2" style={{ gap: '20px' }}>
                 <div className="field">
                   <label htmlFor="name">Full name</label>

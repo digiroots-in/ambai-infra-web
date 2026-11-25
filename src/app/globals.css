@@ -350,14 +350,6 @@ h4 {
   box-shadow: none;
 }
 
-.site-header .brand img {
-  transition: filter .3s ease;
-}
-
-.site-header.over-hero .brand img {
-  filter: brightness(0) invert(1) drop-shadow(0 1px 6px rgba(0, 0, 0, 0.35));
-}
-
 .site-header.over-hero .nav-toggle span,
 .site-header.over-hero .nav-toggle span::before,
 .site-header.over-hero .nav-toggle span::after {
@@ -384,7 +376,7 @@ h4 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-block: 16px;
+  padding-block: 10px;
 }
 
 .brand {
@@ -399,7 +391,13 @@ h4 {
 
 .brand-logo {
   display: block;
-  height: 72px;
+  height: 90px;
+  width: auto;
+}
+
+.footer-logo {
+  display: block;
+  height: 100px;
   width: auto;
 }
 
@@ -510,7 +508,7 @@ h4 {
 
 @media (max-width: 880px) {
   .brand-logo {
-    height: 60px;
+    height: 70px;
   }
 
   .nav-links {

@@ -9,11 +9,11 @@ export default function Footer() {
           <div>
             <div className="brand" style={{ marginBottom: '14px' }}>
               <Image 
-                src="/images/ambaai_logo.png" 
+                src="/images/ambaai_logo.svg" 
                 alt="Ambaai Logo" 
-                width={200} 
-                height={70} 
-                style={{ display: 'block', height: '70px', width: 'auto' }} 
+                width={222} 
+                height={100} 
+                className="footer-logo" 
               />
             </div>
             <p>Where innovation meets infrastructure. Execution contractors serving South Maharashtra for 16 years.</p>
@@ -31,7 +31,7 @@ export default function Footer() {
             <h4>Contact</h4>
             <ul>
               <li>101, Swarajya Bhakti,<br />1959 E Ward, 5th Lane,<br />Rajarampuri, Kolhapur &ndash; 416008</li>
-              <li><a href="mailto:ambaaiinfrastructurepvtltd@gmail.com">ambaaiinfrastructurepvtltd@gmail.com</a></li>
+              <li><a href="mailto:info@ambaaiinfra.com">info@ambaaiinfra.com</a></li>
             </ul>
           </div>
         </div>

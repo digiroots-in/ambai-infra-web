@@ -20,6 +20,7 @@ export default function Header() {
   const pathname = usePathname();
   const isHome = pathname === '/';
   const [lastScrollY, setLastScrollY] = useState(0);
+  const isOverHero = isHome && overHero && !isOpen;
 
   const handleScroll = useCallback(() => {
     const currentY = window.scrollY;
@@ -57,16 +58,16 @@ export default function Header() {
 
   return (
     <header
-      className={`site-header${isHome ? ' is-home' : ''}${scrolled ? ' scrolled' : ''}${isHome && overHero && !isOpen ? ' over-hero' : ''}`}
+      className={`site-header${isHome ? ' is-home' : ''}${scrolled ? ' scrolled' : ''}${isOverHero ? ' over-hero' : ''}`}
       style={{ transform: visible ? 'translateY(0)' : 'translateY(-100%)' }}
     >
       <nav className="nav container">
         <Link href="/" className="brand" onClick={() => setIsOpen(false)}>
           <Image
-            src="/images/ambaai_logo.png"
+            src="/images/ambaai_logo.svg"
             alt="Ambaai Infrastructure"
-            width={216}
-            height={72}
+            width={200}
+            height={90}
             priority
             className="brand-logo"
           />
