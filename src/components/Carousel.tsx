@@ -6,7 +6,7 @@ import styles from './Carousel.module.css';
 
 const slides = [
   {
-    image: "/images/hero-highway.jpg",
+    image: "/images/hero-highway.png",
     alt: "Newly built four-lane highway running through green countryside",
     eyebrow: "Roads & Highways",
     title: "152 KM+ of Road Development",
