@@ -6,6 +6,12 @@ import styles from './Carousel.module.css';
 
 const slides = [
   {
+    image: "/images/hero-highway.jpg",
+    alt: "Newly built four-lane highway running through green countryside",
+    eyebrow: "Roads & Highways",
+    title: "152 KM+ of Road Development",
+  },
+  {
     image: "/images/hero-roadwork.jpg",
     alt: "Road embankment work with soil compactor and dump truck",
     eyebrow: "Roads & Highways",

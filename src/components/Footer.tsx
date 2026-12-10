@@ -31,7 +31,10 @@ export default function Footer() {
             <h4>Contact</h4>
             <ul>
               <li>101, Swarajya Bhakti,<br />1959 E Ward, 5th Lane,<br />Rajarampuri, Kolhapur &ndash; 416008</li>
-              <li><a href="mailto:info@ambaaiinfra.com">info@ambaaiinfra.com</a></li>
+              <li>Contact &ndash; <a href="tel:+919657201155">9657201155</a></li>
+              <li>Office &ndash; <a href="tel:+919096333057">9096333057</a></li>
+              <li><a href="mailto:ambaaiinfrastructurepvtLtd@gmail.com" style={{ wordBreak: 'break-all' }}>ambaaiinfrastructurepvtLtd@gmail.com</a></li>
+              <li><a href="https://walink.me/skdwva" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></li>
             </ul>
           </div>
         </div>

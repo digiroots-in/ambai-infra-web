@@ -16,15 +16,15 @@ export default function Home() {
           <div className="grid-4" style={{ gap: '24px' }}>
             <Reveal delay={0.1}>
               <div style={{ fontFamily: 'var(--display)', fontSize: 'clamp(30px,3.4vw,44px)', fontWeight: 900 }}>
-                <AnimatedCounter target={16} suffix="+" />
-              </div>
-              <p className="eyebrow" style={{ marginTop: '8px' }}>Years of Execution</p>
-            </Reveal>
-            <Reveal delay={0.2}>
-              <div style={{ fontFamily: 'var(--display)', fontSize: 'clamp(30px,3.4vw,44px)', fontWeight: 900 }}>
                 <AnimatedCounter target={20} />
               </div>
               <p className="eyebrow" style={{ marginTop: '8px' }}>Major Projects</p>
+            </Reveal>
+            <Reveal delay={0.2}>
+              <div style={{ fontFamily: 'var(--display)', fontSize: 'clamp(30px,3.4vw,44px)', fontWeight: 900 }}>
+                <AnimatedCounter target={152} suffix="KM+" />
+              </div>
+              <p className="eyebrow" style={{ marginTop: '8px' }}>Road Development</p>
             </Reveal>
             <Reveal delay={0.3}>
               <div style={{ fontFamily: 'var(--display)', fontSize: 'clamp(30px,3.4vw,44px)', fontWeight: 900 }}>
