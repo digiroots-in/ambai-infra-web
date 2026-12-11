@@ -17,7 +17,7 @@ export default function HeroSection() {
           <Reveal>
             <div className={styles.meta}>
               <span className={styles.dot}></span>
-              Kolhapur, South Maharashtra &mdash; Est. 2010
+              Kolhapur, South Maharashtra
             </div>
           </Reveal>
         </div>

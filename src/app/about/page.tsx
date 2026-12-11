@@ -11,7 +11,7 @@ export default function About() {
           <AnimatedText 
             text="Built on trust, focused on quality."
           />
-          <p className="lede">For 16 years, Ambaai Infrastructure Pvt. Ltd. has executed canal, dam, excavation, earthmoving and road work across South Maharashtra &mdash; with trained crews and high-tech assets on every site.</p>
+          <p className="lede">Ambaai Infrastructure Pvt. Ltd. executes canal, dam, excavation, earthmoving and road work across South Maharashtra &mdash; with trained crews and high-tech assets on every site.</p>
         </div>
       </section>
 
@@ -21,7 +21,7 @@ export default function About() {
             <Reveal>
               <p className="eyebrow">Company overview</p>
               <h2 style={{ marginTop: '14px' }}>Sixteen years in the same field.</h2>
-              <p className="lede" style={{ marginTop: '20px' }}>Ambaai Infrastructure Pvt. Ltd. has been working in the same field for the last 16 years. We have well-trained workers, supervisors and technicians in our company, high-tech excavation equipment, and other assigned assets. We provide best-quality work.</p>
+              <p className="lede" style={{ marginTop: '20px' }}>At Ambaai Infrastructure Pvt. Ltd., we have well-trained workers, supervisors and technicians in our company, high-tech excavation equipment, and other assigned assets. We provide best-quality work.</p>
               <p className="lede" style={{ marginTop: '16px' }}>We mainly work in canal work, dam work, excavation work, earthmoving, road work, and all civil work. Till now we have completed almost 9 works successfully and are a well-known company in the Kolhapur location.</p>
             </Reveal>
             <Reveal delay={0.2}>

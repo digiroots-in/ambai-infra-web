@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s | Ambaai Infrastructure",
   },
   description:
-    "Ambaai Infrastructure Pvt. Ltd. — 16+ years executing earthwork, canal, dam, road & heavy civil projects across South Maharashtra. Trusted by JSW, DP Jain, SBIPL & more.",
+    "Ambaai Infrastructure Pvt. Ltd. — executing earthwork, canal, dam, road & heavy civil projects across South Maharashtra. Trusted by JSW, DP Jain, SBIPL & more.",
   keywords: [
     "earthwork contractors Kolhapur",
     "road construction Maharashtra",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     siteName: "Ambaai Infrastructure Pvt. Ltd.",
     title: "Ambaai Infrastructure — Earthwork, Road & Civil Contractors",
     description:
-      "16+ years of trusted execution in earthwork, dam, canal, road & civil projects across South Maharashtra. Built on trust, focused on quality.",
+      "Trusted execution in earthwork, dam, canal, road & civil projects across South Maharashtra. Built on trust, focused on quality.",
     images: [
       {
         url: "/images/hero-roadwork.jpg",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Ambaai Infrastructure — Earthwork & Civil Contractors",
     description:
-      "16+ years executing earthwork, roads, dams & civil works across South Maharashtra. Trusted by major clients.",
+      "Executing earthwork, roads, dams & civil works across South Maharashtra. Trusted by major clients.",
     images: ["/images/hero-roadwork.jpg"],
   },
   robots: {

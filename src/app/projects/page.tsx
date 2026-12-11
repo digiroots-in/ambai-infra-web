@@ -187,7 +187,7 @@ export default function Projects() {
       <section className="page-hero">
         <p className="eyebrow on-dark container">Track record</p>
         <div className="container">
-          <AnimatedText text="Twenty projects. Twelve years. One growing record." />
+          <AnimatedText text="Twenty projects. One growing record." />
           <p className="lede">From a 7,40,000 m&sup3; dam embankment near Ratnagiri in 2014 to an 8,00,000 m&sup3; package for JSW Steel in 2025&ndash;26 &mdash; the full project ledger, in order.</p>
         </div>
       </section>

@@ -16,7 +16,7 @@ export default function Footer() {
                 className="footer-logo" 
               />
             </div>
-            <p>Where innovation meets infrastructure. Execution contractors serving South Maharashtra for 16 years.</p>
+            <p>Where innovation meets infrastructure. Execution contractors serving South Maharashtra.</p>
           </div>
           <div>
             <h4>Navigate</h4>
